@@ -1,0 +1,5 @@
+{
+  "name": "Mini CRM Dashboard",
+  "description": "A responsive Mini CRM (Customer Relationship Management) application built with React, TypeScript, and Tailwind CSS. It features user authentication, customer and lead management, and a reporting dashboard with charts. The backend is mocked for demonstration purposes.",
+  "requestFramePermissions": []
+}
