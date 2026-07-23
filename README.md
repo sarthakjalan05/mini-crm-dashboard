@@ -1,7 +1,7 @@
 
 # Mini CRM - Frontend Assignment
 
-This project is a responsive Mini CRM (Customer Relationship Management) application built with React, TypeScript, and Tailwind CSS. It was created as a frontend solution for the Dev Innovations Labs Full Stack Developer Assignment.
+This project is a responsive Mini CRM (Customer Relationship Management) application built with React, TypeScript, and Tailwind CSS.
 
 ## Features
 
